@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Notivo</string>
+    <string name="all_notes">Tümü</string>
+    <string name="personal">Kişisel</string>
+    <string name="work">İş</string>
+    <string name="shopping">Alışveriş</string>
+    <string name="note_title">Not Başlığı</string>
+    <string name="note_content">Not içeriği</string>
+    <string name="add_note">Not Ekle</string>
+    <string name="save_note">Kaydet</string>
+    <string name="enter_title">Başlık girin...</string>
+    <string name="enter_content">İçerik girin...</string>
+</resources>
